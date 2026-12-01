@@ -13282,6 +13282,28 @@
       "enabled": true,
       "serviceCode": "NOC",
       "tenantId": "hp"
+    },
+    {
+      "id": 1730,
+      "name": "DDP Dashbaord Search",
+      "url": "/digital-door-plate/door-plate/dashboard/_search",
+      "parentModule": "noc-services",
+      "displayName": "DDP Dashbaord Search",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "GB",
+      "tenantId": "hp"
+    },
+    {
+      "id": 1731,
+      "name": "DDP Dashbaord Search",
+      "url": "/garbage-service/ddp-dispatch/_receive",
+      "parentModule": "noc-services",
+      "displayName": "DDP Dashbaord Search",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "GB",
+      "tenantId": "hp"
     }
   ]
 }
