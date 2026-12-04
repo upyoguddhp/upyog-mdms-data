@@ -13232,6 +13232,117 @@
       "serviceCode": "ADMIN",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 1726,
+      "name": "Generate QR Code",
+      "url": "/garbage-service/ddp-dispatch/_generateQr",
+      "displayName": "Generate QR Code",
+      "orderNumber": 1,
+      "queryParams": null,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "ADMIN",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 1727,
+      "name": "receive ddp dispatch",
+      "url": "/garbage-service/ddp-dispatch/_receive",
+      "displayName": "Receive DDP Dispatch",
+      "orderNumber": 1,
+      "queryParams": null,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "ADMIN",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 1728,
+      "name": "ddp status count",
+      "url": "/digital-door-plate/door-plate/_ddpStatusCount",
+      "displayName": "DDP Status Count",
+      "orderNumber": 1,
+      "queryParams": null,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "ADMIN",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 1729,
+      "name": "Create NOC",
+      "url": "/noc-services/v1/noc/_getNocTemplate",
+      "parentModule": "noc-services",
+      "displayName": "Create NOC",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "NOC",
+      "tenantId": "hp"
+    },
+    {
+      "id": 1730,
+      "name": "DDP Dashbaord Search",
+      "url": "/digital-door-plate/door-plate/dashboard/_search",
+      "parentModule": "noc-services",
+      "displayName": "DDP Dashbaord Search",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "GB",
+      "tenantId": "hp"
+    },
+    {
+      "id": 1731,
+      "name": "DDP Dashbaord Search",
+      "url": "/garbage-service/ddp-dispatch/_receive",
+      "parentModule": "noc-services",
+      "displayName": "DDP Dashbaord Search",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "GB",
+      "tenantId": "hp"
+    },
+    {
+      "id": 1732,
+      "name": "Search Rejected plates",
+      "url": "/garbage-service/garbage-accounts/_searchRejectedPlates",
+      "displayName": "Search Rejected plates",
+      "orderNumber": 1,
+      "queryParams": null,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "ADMIN",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 1733,
+      "name": "Search DDP Pending Installation",
+      "url": "/garbage-service/garbage-accounts/_searchDdpPendingInstallation",
+      "displayName": "Search DDP Pending Installation",
+      "orderNumber": 1,
+      "queryParams": null,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "ADMIN",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 1734,
+      "name": "Update DDP Installation",
+      "url": "/garbage-service/garbage-accounts/_updateDdpInstallation",
+      "displayName": "Update DDP Installation",
+      "orderNumber": 1,
+      "queryParams": null,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "ADMIN",
+      "code": "null",
+      "path": ""
     }
   ]
 }
