@@ -162,13 +162,13 @@
       "tenantId": "hp.Kangra",
       "feeStructureOf": "tradeCategory",
       "type": "Transportation & Logistics",
-      "price": 0
+      "price": 1
     },
     {
       "tenantId": "hp.Kangra",
       "feeStructureOf": "zone",
       "type": "A",
-      "price": 1
+      "price": 0
     }
   ]
 }
