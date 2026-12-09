@@ -13282,6 +13282,67 @@
       "enabled": true,
       "serviceCode": "NOC",
       "tenantId": "hp"
+    },
+    {
+      "id": 1730,
+      "name": "DDP Dashbaord Search",
+      "url": "/digital-door-plate/door-plate/dashboard/_search",
+      "parentModule": "noc-services",
+      "displayName": "DDP Dashbaord Search",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "GB",
+      "tenantId": "hp"
+    },
+    {
+      "id": 1731,
+      "name": "DDP Dashbaord Search",
+      "url": "/garbage-service/ddp-dispatch/_receive",
+      "parentModule": "noc-services",
+      "displayName": "DDP Dashbaord Search",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "GB",
+      "tenantId": "hp"
+    },
+    {
+      "id": 1732,
+      "name": "Search Rejected plates",
+      "url": "/garbage-service/garbage-accounts/_searchRejectedPlates",
+      "displayName": "Search Rejected plates",
+      "orderNumber": 1,
+      "queryParams": null,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "ADMIN",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 1733,
+      "name": "Search DDP Pending Installation",
+      "url": "/garbage-service/garbage-accounts/_searchDdpPendingInstallation",
+      "displayName": "Search DDP Pending Installation",
+      "orderNumber": 1,
+      "queryParams": null,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "ADMIN",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 1734,
+      "name": "Update DDP Installation",
+      "url": "/garbage-service/garbage-accounts/_updateDdpInstallation",
+      "displayName": "Update DDP Installation",
+      "orderNumber": 1,
+      "queryParams": null,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "ADMIN",
+      "code": "null",
+      "path": ""
     }
   ]
 }

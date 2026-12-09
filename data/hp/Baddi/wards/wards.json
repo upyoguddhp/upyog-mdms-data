@@ -3,49 +3,94 @@
   "moduleName": "wards",
   "wards": [
     {
-      "name": "Harijan Basti",
+      "name": "Haripur Sandholl",
       "code": "68144",
-	  "active":"true"
+	  "active":"true",
+    "wardNumber":"1"
     },
     {
-      "name": "Baddi Bazar",
+      "name": "Haripur Sandholl -2 Sabji Mandi",
       "code": "68145",
-	  "active":"true"
+	  "active":"true",
+    "wardNumber":"2"
     },
     {
-      "name": "Suraj Mazra Labana-I",
+      "name": "Baddi Ward",
       "code": "68146",
-	  "active":"true"
+	  "active":"true",
+    "wardNumber":"3"
     },
     {
-      "name": "Suraj Mazra Labana-II",
+      "name": "Swaraj Majra Labana Ward",
       "code": "68147",
-	  "active":"true"
+	  "active":"true",
+    "wardNumber":"4"
     },
     {
-      "name": "Suraj Mazra Gujran Juddi Khurd",
+      "name": "Judi Khurd Ward",
       "code": "68148",
-	  "active":"true"
+	  "active":"true",
+    "wardNumber":"5"
     },
     {
-      "name": "Juddi Kalan Katha Bhatoli Kalan",
+      "name": "Katha Ward",
       "code": "68149",
-	  "active":"true"
+	  "active":"true",
+    "wardNumber":"6"
     },
 	{
-      "name": "Vardhman, Birla&DCM",
+      "name": "Amrawati Ward",
       "code": "68150",
-	  "active":"true"
+	  "active":"true",
+    "wardNumber":"7"
     },
 	{
-      "name": "Billanwali Labana ",
+      "name": "Billanwali Gujjran Ward",
       "code": "68151",
-	  "active":"true"
+	  "active":"true",
+    "wardNumber":"8"
     },
 	{
-      "name": "Housing Board Phase-III Billanwali Labana",
+      "name": "Billanwali Labana Ward",
       "code": "68152",
-	  "active":"true"
+	  "active":"true",
+    "wardNumber":"9"
+    },
+    {
+      "name": "Vardhman",
+      "code": "68153",
+	  "active":"true",
+    "wardNumber":"10"
+    },
+     {
+      "name": "Bhatolikhud",
+      "code": "68154",
+	  "active":"true",
+    "wardNumber":"11"
+    },
+     {
+      "name": "Jharmajri",
+      "code": "68155",
+	  "active":"true",
+    "wardNumber":"12"
+    },
+     {
+      "name": "Kunjhal",
+      "code": "68156",
+	  "active":"true",
+    "wardNumber":"13"
+    },
+     {
+      "name": "Baliyana",
+      "code": "68157",
+	  "active":"true",
+    "wardNumber":"14"
+    },
+     {
+      "name": "Barotiwala",
+      "code": "68158",
+	  "active":"true",
+    "wardNumber":"15"
     }
   ]
 }
