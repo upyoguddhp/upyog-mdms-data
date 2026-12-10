@@ -1013,7 +1013,7 @@
       "description": "Bar NOC Approver"
     },
     {
-      "code": "DDP_Installer",
+      "code": "DDP_INSTALLER",
       "name": "DDP Installer",
       "description": "DDP Installer"
     }
