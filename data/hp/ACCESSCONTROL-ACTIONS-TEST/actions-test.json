@@ -13343,6 +13343,19 @@
       "serviceCode": "ADMIN",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 1735,
+      "name": "DDP data search",
+      "url": "/garbage-service/ddp-plate/_search",
+      "displayName": "DDP data search",
+      "orderNumber": 1,
+      "queryParams": null,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "ADMIN",
+      "code": "null",
+      "path": ""
     }
   ]
 }
