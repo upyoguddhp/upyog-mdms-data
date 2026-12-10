@@ -1011,6 +1011,11 @@
       "code": "BAR_NOC_APPROVER",
       "name": "Bar NOC Approver",
       "description": "Bar NOC Approver"
+    },
+    {
+      "code": "DDP_Installer",
+      "name": "DDP Installer",
+      "description": "DDP Installer"
     }
   ]
 }
