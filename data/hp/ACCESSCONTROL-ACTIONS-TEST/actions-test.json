@@ -13356,6 +13356,17 @@
       "serviceCode": "ADMIN",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 1736,
+      "name": "BS_CreatePaymentAdjustment",
+      "url": "/billing-service/paymentadjustment/_create",
+      "displayName": "Create Payment Adjustment",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "BILLING_SERVICE",
+      "code": "null",
+      "path": "Billing Service.BS_CreatePaymentAdjustment"
     }
   ]
 }

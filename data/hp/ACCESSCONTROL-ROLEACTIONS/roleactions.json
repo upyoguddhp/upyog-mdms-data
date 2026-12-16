@@ -30627,6 +30627,18 @@
       "actionid": 1735,
       "actioncode": "",
       "tenantId": "hp"
+    },
+    {
+      "rolecode": "GB_VERIFIER",
+      "actionid": 1736,
+      "actioncode": "",
+      "tenantId": "hp"
+    },
+    {
+      "rolecode": "PROPERTY_VERIFIER",
+      "actionid": 1736,
+      "actioncode": "",
+      "tenantId": "hp"
     }
   ]
 }
