@@ -470,7 +470,7 @@
       "tenantId": "hp.Kullu",
       "active": "true"
     },
-     {
+    {
       "categories": "Commercial",
       "subcategories": "Govt Office",
       "subcategorytype": "ISBT Kullu",
@@ -623,6 +623,18 @@
       "variableUnitCost": "250",
       "fixedUnitCost": 0,
       "fee": 2500,
+      "tenantId": "hp.Kullu",
+      "active": "true"
+    },
+    {
+      "categories": "Hospital",
+      "subcategories": "Hospital",
+      "subcategorytype": "Regional Hospital",
+      "bplRebatePercentage": 0,
+      "isAdditonalCostAdded": true,
+      "variableUnitCost": 0,
+      "fixedUnitCost": 0,
+      "fee": 20000,
       "tenantId": "hp.Kullu",
       "active": "true"
     },
