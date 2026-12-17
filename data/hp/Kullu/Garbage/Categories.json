@@ -627,6 +627,18 @@
       "active": "true"
     },
     {
+      "categories": "Hospital",
+      "subcategories": "Hospital",
+      "subcategorytype": "Regional Hospital",
+      "bplRebatePercentage": 0,
+      "isAdditonalCostAdded": true,
+      "variableUnitCost": 0,
+      "fixedUnitCost": 0,
+      "fee": 20000,
+      "tenantId": "hp.Kullu",
+      "active": "true"
+    },
+    {
       "categories": "Government Establishments",
       "subcategories": "Govt. School",
       "subcategorytype": "Govt. School",
