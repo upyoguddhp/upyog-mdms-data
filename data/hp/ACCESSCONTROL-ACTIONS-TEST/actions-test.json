@@ -13356,6 +13356,28 @@
       "serviceCode": "ADMIN",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 1736,
+      "name": "BS_CreatePaymentAdjustment",
+      "url": "/billing-service/paymentadjustment/_create",
+      "displayName": "Create Payment Adjustment",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "BILLING_SERVICE",
+      "code": "null",
+      "path": "Billing Service.BS_CreatePaymentAdjustment"
+    },
+    {
+      "id": 1737,
+      "name": "propertytaxCalculator by application",
+      "url": "/property-services/property-scheduler/tax-calculator/by-application",
+      "displayName": "Property Tax Calculator by Application",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "PROPERTY_SERVICE",
+      "code": "null",
+      "path": "Property Service.propertytaxCalculator by application"
     }
   ]
 }
