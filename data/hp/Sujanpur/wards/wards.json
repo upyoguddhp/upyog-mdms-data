@@ -16,9 +16,15 @@
     },
     {
       "name": "Mohalla Babaswroopgir, Jogi/Doli",
-      "code": "11480",
+      "code": "11479",
 	  "active":"true",
     "wardNumber": "3"
+    },
+    {
+      "name": "Mohalla Doli",
+      "code": "11480",
+	  "active":"true",
+    "wardNumber": "4"
     },
     {
       "name": "Mohalla Harizan Basti, Darian",
