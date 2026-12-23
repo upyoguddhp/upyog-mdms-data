@@ -631,7 +631,7 @@
       "subcategories": "Hospital",
       "subcategorytype": "Regional Hospital",
       "bplRebatePercentage": 0,
-      "isAdditonalCostAdded": true,
+      "isAdditonalCostAdded": false,
       "variableUnitCost": 0,
       "fixedUnitCost": 0,
       "fee": 20000,
