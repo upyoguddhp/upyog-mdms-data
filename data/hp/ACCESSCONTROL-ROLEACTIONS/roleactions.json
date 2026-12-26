@@ -30699,6 +30699,18 @@
       "actionid": 1741,
       "actioncode": "",
       "tenantId": "hp"
+    },
+    {
+      "rolecode": "EMPLOYEE",
+      "actionid": 1742,
+      "actioncode": "",
+      "tenantId": "hp"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 1742,
+      "actioncode": "",
+      "tenantId": "hp"
     }
   ]
 }
