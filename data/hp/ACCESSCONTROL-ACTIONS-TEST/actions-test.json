@@ -13421,6 +13421,17 @@
       "serviceCode": "SV-SERVICES",
       "code": "null",
       "path": "Street Vendor Service.Street Vendor Create Demand"
+    },
+    {
+      "id": 1742,
+      "name": "Street Vendor Create Search",
+      "url": "/sv-services/street-vending/_search",
+      "displayName": "Street Vendor Create Search",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "SV-SERVICES",
+      "code": "null",
+      "path": "Street Vendor Service.Street Vendor Search"
     }
   ]
 }
