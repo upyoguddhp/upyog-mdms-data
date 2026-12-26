@@ -27920,7 +27920,7 @@
       "actioncode": "",
       "tenantId": "hp"
     },
-     {
+    {
       "rolecode": "LMK",
       "actionid": 1500,
       "actioncode": "",
@@ -27977,9 +27977,9 @@
     {
       "rolecode": "LMK",
       "actionid": 1502,
-      "actioncode": "", 
+      "actioncode": "",
       "tenantId": "hp"
-    },  
+    },
     {
       "rolecode": "CITIZEN",
       "actionid": 1503,
@@ -27992,7 +27992,7 @@
       "actioncode": "",
       "tenantId": "hp"
     },
-      {
+    {
       "rolecode": "LMK",
       "actionid": 1503,
       "actioncode": "",
@@ -28250,7 +28250,7 @@
       "actioncode": "",
       "tenantId": "hp"
     },
-     {
+    {
       "rolecode": "LMK",
       "actionid": 1513,
       "actioncode": "",
@@ -28586,7 +28586,7 @@
       "actioncode": "",
       "tenantId": "hp"
     },
-     {
+    {
       "rolecode": "LMK",
       "actionid": 1542,
       "actioncode": "",
@@ -28711,7 +28711,7 @@
       "actionid": 1553,
       "actioncode": "",
       "tenantId": "hp"
-    }, 
+    },
     {
       "rolecode": "LMK",
       "actionid": 1553,
@@ -30405,7 +30405,7 @@
       "actionid": 1716,
       "actioncode": "",
       "tenantId": "hp"
-    } ,
+    },
     {
       "rolecode": "EMPLOYEE",
       "actionid": 1717,
@@ -30649,6 +30649,54 @@
     {
       "rolecode": "CITIZEN",
       "actionid": 1737,
+      "actioncode": "",
+      "tenantId": "hp"
+    },
+    {
+      "rolecode": "EMPLOYEE",
+      "actionid": 1738,
+      "actioncode": "",
+      "tenantId": "hp"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 1738,
+      "actioncode": "",
+      "tenantId": "hp"
+    },
+    {
+      "rolecode": "EMPLOYEE",
+      "actionid": 1739,
+      "actioncode": "",
+      "tenantId": "hp"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 1739,
+      "actioncode": "",
+      "tenantId": "hp"
+    },
+    {
+      "rolecode": "EMPLOYEE",
+      "actionid": 1740,
+      "actioncode": "",
+      "tenantId": "hp"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 1740,
+      "actioncode": "",
+      "tenantId": "hp"
+    },
+    {
+      "rolecode": "EMPLOYEE",
+      "actionid": 1741,
+      "actioncode": "",
+      "tenantId": "hp"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 1741,
       "actioncode": "",
       "tenantId": "hp"
     }

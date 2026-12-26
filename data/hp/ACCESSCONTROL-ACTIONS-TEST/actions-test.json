@@ -12056,7 +12056,6 @@
       "code": "null",
       "path": "Grievance Redressal.Grievance.Create Complaint"
     },
-    
     {
       "id": 1635,
       "name": "sevabandu-userbookinghistory",
@@ -13136,7 +13135,7 @@
       "serviceCode": "ADMIN",
       "code": "null",
       "path": ""
-    }, 
+    },
     {
       "id": 1718,
       "name": "psg-bulk",
@@ -13378,6 +13377,50 @@
       "serviceCode": "PROPERTY_SERVICE",
       "code": "null",
       "path": "Property Service.propertytaxCalculator by application"
+    },
+    {
+      "id": 1738,
+      "name": "Street Vendor Create",
+      "url": "/sv-services/street-vending/_create",
+      "displayName": "Street Vendor Create",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "SV-SERVICES",
+      "code": "null",
+      "path": "Street Vendor Service.Street Vendor Create"
+    },
+    {
+      "id": 1739,
+      "name": "Street Vendor Update",
+      "url": "/sv-services/street-vending/_update",
+      "displayName": "Street Vendor Update",
+      "orderNumber": 2,
+      "enabled": true,
+      "serviceCode": "SV-SERVICES",
+      "code": "null",
+      "path": "Street Vendor Service.Street Vendor Update"
+    },
+    {
+      "id": 1740,
+      "name": "Street Vendor Delete",
+      "url": "/sv-services/street-vending/_deletedraft",
+      "displayName": "Street Vendor Delete",
+      "orderNumber": 3,
+      "enabled": true,
+      "serviceCode": "SV-SERVICES",
+      "code": "null",
+      "path": "Street Vendor Service.Street Vendor Delete"
+    },
+    {
+      "id": 1741,
+      "name": "Street Vendor Create Demand",
+      "url": "/sv-services/street-vending/_createdemand",
+      "displayName": "Street Vendor Create Demand",
+      "orderNumber": 4,
+      "enabled": true,
+      "serviceCode": "SV-SERVICES",
+      "code": "null",
+      "path": "Street Vendor Service.Street Vendor Create Demand"
     }
   ]
 }
