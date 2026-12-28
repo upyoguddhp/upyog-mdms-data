@@ -13432,6 +13432,94 @@
       "serviceCode": "SV-SERVICES",
       "code": "null",
       "path": "Street Vendor Service.Street Vendor Search"
+    },
+    {
+      "id": 1743,
+      "name": "MSSC Search",
+      "url": "/mssc-services/application/_search",
+      "displayName": "MSSC Search",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Search"
+    },
+    {
+      "id": 1744,
+      "name": "MSSC Post",
+      "url": "/mssc-services/application/_posts",
+      "displayName": "MSSC Post",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Post"
+    },
+    {
+      "id": 1745,
+      "name": "MSSC Create",
+      "url": "/mssc-services/application/_create",
+      "displayName": "MSSC Create",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Create"
+    },
+    {
+      "id": 1746,
+      "name": "MSSC Update",
+      "url": "/mssc-services/application/_update",
+      "displayName": "MSSC Update",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Update"
+    },
+    {
+      "id": 1747,
+      "name": "MSSC Action",
+      "url": "/mssc-services/application/_action",
+      "displayName": "MSSC Action",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Action"
+    },
+    {
+      "id": 1748,
+      "name": "MSSC Login",
+      "url": "/mssc-services/application/_login",
+      "displayName": "MSSC Login",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Login"
+    },
+    {
+      "id": 1749,
+      "name": "MSSC User Update",
+      "url": "/user/password/_update",
+      "displayName": "MSSC User Update",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC User Update"
+    },
+    {
+      "id": 1750,
+      "name": "MSSC User Update",
+      "url": "/user/password/_update",
+      "displayName": "MSSC User Update",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC User Update"
     }
   ]
 }

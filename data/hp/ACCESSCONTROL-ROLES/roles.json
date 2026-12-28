@@ -1046,6 +1046,11 @@
       "code": "MSSC_APPROVER",
       "name": "MSSC Approver",
       "description": "MSSC Approver"
+    },
+    {
+      "code": "MSSC_EMPLOYEE",
+      "name": "MSSC Employee",
+      "description": "MSSC Employee"
     }
   ]
 }
