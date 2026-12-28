@@ -1026,6 +1026,11 @@
       "code": "SVCEMP",
       "name": "SVC EMPLOYEE",
       "description": "SVC Employee"
+    },
+        {
+      "code": "DDP_SAFAI_MITRA",
+      "name": "DDP Safai Mitra",
+      "description": "DDP Safai Mitra"
     }
   ]
 }
