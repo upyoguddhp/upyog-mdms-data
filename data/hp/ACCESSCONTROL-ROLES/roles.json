@@ -1036,6 +1036,16 @@
       "code": "API_USER",
       "name": "API User",
       "description": "API User"
+    },
+    {
+      "code": "MSSC_VENDOR",
+      "name": "MSSC Vendor",
+      "description": "MSSC Vendor"
+    },
+    {
+      "code": "MSSC_APPROVER",
+      "name": "MSSC Approver",
+      "description": "MSSC Approver"
     }
   ]
 }
