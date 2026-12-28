@@ -376,6 +376,18 @@
     },
     {
       "categories": "Commercial",
+      "subcategories": "Homestays / Bread n Breakfasts / Paying Guest Facility / Hostels",
+      "subcategorytype": "PG/Hostel /Guest House(Upto 10 rooms)",
+      "bplRebatePercentage": 0,
+      "isAdditonalCostAdded": false,
+      "variableUnitCost": 0,
+      "fixedUnitCost": 0,
+      "fee": 500,
+      "tenantId": "hp.Palampur",
+      "active": "true"
+    },
+    {
+      "categories": "Commercial",
       "subcategories": "Dharamshala/Sarai",
       "subcategorytype": "Dharamshala/Sarai",
       "bplRebatePercentage": 0,
