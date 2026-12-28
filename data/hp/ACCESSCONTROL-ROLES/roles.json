@@ -1016,6 +1016,16 @@
       "code": "DDP_INSTALLER",
       "name": "DDP Installer",
       "description": "DDP Installer"
+    },
+    {
+      "code": "TVCEMPLOYEE",
+      "name": "TVC Employee",
+      "description": "TV C Employee"
+    },
+    {
+      "code": "SVCEMP",
+      "name": "SVC EMPLOYEE",
+      "description": "SVC Employee"
     }
   ]
 }
