@@ -13520,6 +13520,116 @@
       "serviceCode": "MSSC",
       "code": "null",
       "path": "MSSC.MSSC User Update"
+    },
+    {
+      "id": 1751,
+      "name": "MSSC Create Vending Zones",
+      "url": "/mdms-v2/v2/_create/StreetVending.VendingZones",
+      "displayName": "MSSC Create Vending Zones",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Create Vending Zones"
+    },
+    {
+      "id": 1752,
+      "name": "MSSC Update Vending Zones",
+      "url": "/mdms-v2/v2/_update/StreetVending.VendingZones",
+      "displayName": "MSSC Update Vending Zones",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Update Vending Zones"
+    },
+    {
+      "id": 1753,
+      "name": "MSSC Create Vending Activity Type",
+      "url": "/mdms-v2/v2/_create/StreetVending.VendingActivityType",
+      "displayName": "MSSC Create Vending Activity Type",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Create Vending Activity Type"
+    },
+    {
+      "id": 1754,
+      "name": "MSSC Update Vending Activity Type",
+      "url": "/mdms-v2/v2/_update/StreetVending.VendingActivityType'",
+      "displayName": "MSSC Update Vending Activity Type",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Update Vending Activity Type"
+    },
+    {
+      "id": 1755,
+      "name": "MSSC Create Localities",
+      "url": "/mdms-v2/v2/_create/StreetVending.Localities",
+      "displayName": "MSSC Create Localities",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Create Localities"
+    },
+    {
+      "id": 1756,
+      "name": "MSSC Update Localities",
+      "url": "/mdms-v2/v2/_update/StreetVending.Localities",
+      "displayName": "MSSC Update Localities",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Update Localities"
+    },
+    {
+      "id": 1757,
+      "name": "MSSC Create Vending Schemes",
+      "url": "/mdms-v2/v2/_create/StreetVending.Schemes",
+      "displayName": "MSSC Create Vending Schemes",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Create Vending Schemes"
+    },
+    {
+      "id": 1758,
+      "name": "MSSC Update Vending Schemes",
+      "url": "/mdms-v2/v2/_update/StreetVending.Schemes",
+      "displayName": "MSSC Update Vending Schemes",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Update Vending Schemes"
+    },
+    {
+      "id": 1759,
+      "name": "MSSC Create Vending Category",
+      "url": "/mdms-v2/v2/_create/StreetVending.Category",
+      "displayName": "MSSC Create Vending Category",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Create Vending Category"
+    },
+    {
+      "id": 1760,
+      "name": "MSSC Update Vending Category",
+      "url": "/mdms-v2/v2/_update/StreetVending.Category",
+      "displayName": "MSSC Update Vending Category",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "MSSC",
+      "code": "null",
+      "path": "MSSC.MSSC Update Vending Category"
     }
   ]
 }
