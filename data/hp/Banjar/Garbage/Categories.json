@@ -531,6 +531,30 @@
             "active": "TRUE"
         },
         {
+			"categories": "Commercial",
+			"subcategories": "Bank",
+			"subcategorytype": "Government Bank",
+			"bplRebatePercentage": 0,
+			"isAdditonalCostAdded": false,
+			"variableUnitCost": 0,
+			"fixedUnitCost": 0,
+			"fee": 500,
+			"tenantId": "hp.Banjar",
+			"active": "TRUE"
+		},
+		{
+			"categories": "Commercial",
+			"subcategories": "Bank",
+			"subcategorytype": "Private Bank",
+			"bplRebatePercentage": 0,
+			"isAdditonalCostAdded": false,
+			"variableUnitCost": 0,
+			"fixedUnitCost": 0,
+			"fee": 500,
+			"tenantId": "hp.Banjar",
+			"active": "TRUE"
+		},
+        {
             "categories": "Commercial",
             "subcategories": "Others",
             "subcategorytype": "Others",
@@ -706,7 +730,7 @@
             "isAdditonalCostAdded": false,
             "variableUnitCost": 0,
             "fixedUnitCost": 0,
-            "fee": 1500,
+            "fee": 1000,
             "tenantId": "hp.Banjar",
             "active": "TRUE"
         },
@@ -728,7 +752,7 @@
             "subcategorytype": "More than 100 Beds",
             "bplRebatePercentage": 0,
             "isAdditonalCostAdded": false,
-            "variableUnitCost": 0,
+            "variableUnitCost": 250,
             "fixedUnitCost": 0,
             "fee": 2000,
             "tenantId": "hp.Banjar",
@@ -1093,6 +1117,42 @@
             "fee": 500,
             "tenantId": "hp.Banjar",
             "active": "TRUE"
-        }
+        },
+        {
+			"categories": "Hospitals & Health Care",
+			"subcategories": "Government Hospital",
+			"subcategorytype": "Upto 50 Beds",
+			"bplRebatePercentage": 0,
+			"isAdditonalCostAdded": false,
+			"variableUnitCost": 0,
+			"fixedUnitCost": 0,
+			"fee": 500,
+			"tenantId": "hp.Banjar",
+			"active": "TRUE"
+		},
+		{
+			"categories": "Hospitals & Health Care",
+			"subcategories": "Government Hospital",
+			"subcategorytype": "51 to 100 Beds",
+			"bplRebatePercentage": 0,
+			"isAdditonalCostAdded": false,
+			"variableUnitCost": 0,
+			"fixedUnitCost": 0,
+			"fee": 1000,
+			"tenantId": "hp.Banjar",
+			"active": "TRUE"
+		},
+		{
+			"categories": "Hospitals & Health Care",
+			"subcategories": "Government  Hospital",
+			"subcategorytype": "More than 100 Beds",
+			"bplRebatePercentage": 0,
+			"isAdditonalCostAdded": false,
+			"variableUnitCost": 0,
+			"fixedUnitCost": 0,
+			"fee": 1500,
+			"tenantId": "hp.Banjar",
+			"active": "TRUE"
+		}
     ]
 }
