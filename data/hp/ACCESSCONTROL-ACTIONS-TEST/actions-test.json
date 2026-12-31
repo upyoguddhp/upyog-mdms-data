@@ -13630,6 +13630,17 @@
       "serviceCode": "MSSC",
       "code": "null",
       "path": "MSSC.MSSC Update Vending Category"
+    },
+    {
+      "id": 1761,
+      "name": "Digital Door Plate Pending Installation",
+      "url": "/digital-door-plate/door-plate/_searchPendingInstallation",
+      "displayName": "Digital Door Plate Pending Installation",
+      "orderNumber": 5,
+      "enabled": true,
+      "serviceCode": "ADMIN",
+      "code": "null",
+      "path": "ADMIN.Digital Door Plate Pending Installation"
     }
   ]
 }
