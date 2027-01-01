@@ -13645,7 +13645,7 @@
     {
       "id": 1762,
       "name": "Collection Summary",
-      "url": "collection-services/collector/_summary",
+      "url": "/collection-services/collector/_summary",
       "displayName": "Collection Summary",
       "orderNumber": 5,
       "enabled": true,
@@ -13656,7 +13656,7 @@
     {
       "id": 1763,
       "name": "Collection Pending Houses",
-      "url": "collection-services/collector/_pendingHouses",
+      "url": "/collection-services/collector/_pendingHouses",
       "displayName": "Collection Pending Houses",
       "orderNumber": 5,
       "enabled": true,
